@@ -12,6 +12,11 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Practica6">
         <activity
+            android:name=".SeatSelection"
+            android:exported="false"
+            android:label="@string/title_activity_seat_selection"
+            android:theme="@style/Theme.Practica6" />
+        <activity
             android:name=".Catalogo"
             android:exported="false" />
         <activity
